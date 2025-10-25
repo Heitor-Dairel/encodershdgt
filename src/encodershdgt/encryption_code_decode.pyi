@@ -1,0 +1,13 @@
+from typing import Optional
+
+
+class EncryptionCodeDecode:
+    value: str
+    password: str
+
+    def __init__(self, value: str, password: str) -> None: ...
+
+    @staticmethod
+    def _generate_key(password: str, salt: bytes) -> bytes: ...
+    def encrypt(self) -> str: ...
+    def decrypt(self) -> Optional[str]: ...
